@@ -1,0 +1,9 @@
+CFLAGS += -I$(CORE_DIR)/libretro-common/include -DHAVE_ZLIB
+
+SOURCES_C   := $(CORE_DIR)/libretro.c \
+	$(CORE_DIR)/overlay.c \
+	$(CORE_DIR)/text.c \
+	$(CORE_DIR)/libretro-common/formats/png/rpng.c \
+	$(CORE_DIR)/libretro-common/streams/trans_stream.c \
+	$(CORE_DIR)/libretro-common/streams/trans_stream_zlib.c \
+	$(CORE_DIR)/libretro-common/streams/trans_stream_pipe.c
